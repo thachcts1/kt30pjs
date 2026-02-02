@@ -7,7 +7,7 @@ for (let i = 1; i <= 50; i++) {
     } 
     else if (i % 3 == 0) {
         console.log("Fizz");
-        sum += i;
+        n += i;
     } 
     else if (i % 3 ==0 && i % 5 ==0) {
         console.log("FizzBuzz");
@@ -16,4 +16,5 @@ for (let i = 1; i <= 50; i++) {
         console.log(i);
     }
 }
+
 console.log("Tổng các số Fizz là:", n);
